@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <meta name="description" content="Rivanoterano – miejsce z mobilnymi doświadczeniami muzycznymi. Zanurz się w rytmicznej rozgrywce Twin Cherry i odkryj inne wyjątkowe tytuły." />
+    <meta name="keywords" content="Rivanoterano, Twin Cherry, muzyczne aplikacje, mobilne tytuły, rytmiczne doświadczenia, gry na urządzenia z Androidem" />
+    <meta content="Rivanoterano" name="author" />
+    <title>Rivanoterano – Przestrzeń mobilnych doświadczeń muzycznych</title>
+    <link href="./style.css" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+    <link href="./assets/main-logo.png" rel="icon" sizes="any" type="image/svg+xml"/>
+    <link href="./assets/main-logo.png" rel="apple-touch-icon" />
+    <link href="/site.webmanifest" rel="manifest" />
+  </head>
+  <body>
+    <!-- Cookie Popup -->
+    <div class="cookie-popup" id="cookiePopup">
+      <div class="cookie-content">
+        <div class="cookie-icon">🍪</div>
+        <h3>PLIKI COOKIE</h3>
+        <p>
+          Używamy plików cookie, aby poprawić komfort korzystania z naszej strony,
+          analizować ruch oraz wspierać kluczowe funkcje serwisu.
+          Kontynuując przeglądanie strony, wyrażasz zgodę na użycie plików cookie
+          zgodnie z naszą Polityką Prywatności.
+        </p>
+        <div class="cookie-buttons">
+          <button class="cookie-btn accept-btn" id="acceptCookies">
+            Akceptuję pliki cookie
+          </button>
+          <button class="cookie-btn reject-btn" id="rejectCookies">
+            Odrzucam
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="wrapper">
+      <!-- Header -->
+      <header class="header">
+        <nav class="navbar">
+          <div class="nav-brand">
+            <img alt="Rivanoterano" class="logo" src="./assets/main-logo.png" />
+            <span class="brand-name">Rivanoterano</span>
+          </div>
+          <ul class="nav-menu">
+            <li><a href="#home">STRONA GŁÓWNA</a></li>
+            <li><a href="#about">O NAS</a></li>
+            <li><a href="#games">GRY</a></li>
+            <li><a href="#reviews">OPINIE</a></li>
+            <li><a href="#gallery">GALERIA</a></li>
+            <li><a class="nav-cta" href="#contact">KONTAKT</a></li>
+          </ul>
+          <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+        </nav>
+      </header>
+      <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="home">
+          <div class="hero-container">
+            <div class="hero-text">
+              <h1>Twin Cherry – ŚWIAT MUZYKI I TWÓRCZOŚCI RYTMICZNEJ</h1>
+              <p>
+                Witamy na platformie Twin Cherry – miejscu, gdzie znajdziesz najciekawsze gry muzyczne i rytmiczne, ich opisy, opinie graczy oraz galerie zdjęć. Pomagamy Ci szybciej wybrać tytuły, które najlepiej pasują do Ciebie lub Twojego dziecka – od kreatywnej zabawy po intensywne rytmiczne wyzwania. Wszystko w jednym miejscu, przejrzyście i wygodnie.
+              </p>
+              <a
+                      class="google-play-btn"
+                      href="https://play.google.com/store/search?q=Twin%20Cherry&c=apps&hl=pl"
+              >
+                <img alt="Pobierz w Google Play" src="./assets/play.svg" />
+              </a>
+            </div>
+          </div>
+        </section>
+        <!-- Features Section -->
+        <section class="features-section" id="games">
+          <div class="features-container">
+            <h2>ZALETY GRY</h2>
+            <div class="features-grid">
+              <div class="feature-card">
+                <div class="feature-icon">
+                  <svg fill="currentColor" height="32" viewbox="0 0 24 24" width="32">
+                    <path
+                            d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zM9.5 16.5l-3.5-3.5 1.5-1.5L9.5 13.5 16.5 6.5 18 8l-8.5 8.5z"
+                    ></path>
+                  </svg>
+                </div>
+                <h3>Kreatywność w centrum gry</h3>
+                <p>
+                  Użyj własnych utworów jako bazy do rytmicznych map — wybieraj, edytuj, twórz i publikuj. Twin Cherry daje Ci narzędzia, byś mógł być autorem własnych poziomów.
+                </p>
+              </div>
+              <div class="feature-card">
+                <div class="feature-icon">
+                  <svg fill="currentColor" height="32" viewbox="0 0 24 24" width="32">
+                    <path
+                            d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+                    ></path>
+                  </svg>
+                </div>
+                <h3>Społeczność i współdzielenie</h3>
+                <p>
+                  Stwórz swój rytm-wzór i podziel się nim z graczami na całym świecie. Odkrywaj ich mapy, komentuj i rozwijaj swoją kreatywność dzięki interakcjom.
+                </p>
+              </div>
+              <div class="feature-card">
+                <div class="feature-icon">
+                  <svg fill="currentColor" height="32" viewbox="0 0 24 24" width="32">
+                    <path
+                            d="M16 4c0-1.11.89-2 2-2s2 .89 2 2-.89 2-2 2-2-.89-2-2zM4 18v-4h3v4h2v-4h3l2 4h2l-2.2-4H16v-5H8C7.45 9 7 8.55 7 8s.45-1 1-1 1 .45 1 1h1c0-1.11-.89-2-2-2s-2 .89-2 2c0 .34.12.65.29.93L4 11.07c-.17-.28-.29-.59-.29-.93C3.71 8.89 4.6 8 5.71 8H6c0-1.11.89-2 2-2s2 .89 2 2h8v5h-2.8l2.2 4h-2l-2-4H4z"
+                    ></path>
+                  </svg>
+                </div>
+                <h3>Rhythm Idols i personalizacja graficzna</h3>
+                <p>
+                  Poznaj „rhythm-idoli” — postacie, które towarzyszą Ci w grze i zwiększają immersję. Odblokuj nowe kolory i wzory nut, by Twoje doświadczenie było naprawdę wyjątkowe.
+                </p>
+              </div>
+              <div class="feature-card">
+                <div class="feature-icon">
+                  <svg fill="currentColor" height="32" viewbox="0 0 24 24" width="32">
+                    <path
+                            d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"
+                    ></path>
+                  </svg>
+                </div>
+                <h3>Stałe aktualizacje i rozwój</h3>
+                <p>
+                  Gra nadal jest w fazie wczesnego dostępu i twórcy zapowiadają kolejne mechaniki, nowe rytmiczne mapy i funkcje — co oznacza, że doświadczenie będzie się stale rozwijać.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- About Section -->
+        <section class="about-section" id="about">
+          <div class="about-container">
+            <div class="about-text">
+              <h2>TWIN CHERRY – TWÓRZ, DŹWIĘKAJ, DZIEL SIĘ</h2>
+              <div class="about-content">
+                <p>
+                  Twin Cherry to innowacyjna gra rytmiczna w fazie wczesnego dostępu, która pozwala Ci nie tylko grać — ale tworzyć. Użyj własnej muzyki, by stworzyć rytmiczne wzory i odtworzyć je w grze. Dziel się nimi z innymi użytkownikami i odkrywaj ścieżkę, która zamienia dźwięk w zabawę.
+                </p>
+                <p>
+                  Twoje palce stają się narzędziem, muzyka — przestrzenią, a społeczność graczy — inspiracją do kolejnych wyzwań. W Twin Cherry możesz również poznać i wykorzystać tzw. „Rhythm Idols” — postacie, które towarzyszą Ci w rozgrywce i dodają charakteru każdej mapie. Personalizuj swój styl dzięki nowym kolorom i wzorom nut, a każdy poziom stanie się Twoim dziełem.
+                </p>
+              </div>
+            </div>
+            <div class="about-image">
+              <img alt="Rozgrywka Twin Cherry" src="./assets/2.png" />
+            </div>
+          </div>
+        </section>
+        <!-- Gallery Section -->
+        <section class="gallery-section" id="gallery">
+          <div class="gallery-container">
+
+            <div class="gallery-grid">
+              <div class="gallery-item">
+                <img alt="Zrzut ekranu Rivanoterano 1" src="./assets/2.1.png" />
+              </div>
+              <div class="gallery-item">
+                <img alt="Zrzut ekranu Rivanoterano 2" src="./assets/2.2.png" />
+              </div>
+              <div class="gallery-item">
+                <img alt="Zrzut ekranu Rivanoterano 3" src="./assets/2.3.png" />
+              </div>
+            </div>
+            <h2>ODKRYJ ŚWIAT TWIN CHERRY</h2>
+            <div class="gallery-description">
+              <p>
+                Twin Cherry to rytmiczna platforma dla kreatywnych graczy — tam, gdzie granie spotyka się z tworzeniem i dzieleniem się muzyką.
+              </p>
+              <p>
+                Wejdź do świata, w którym Ty decydujesz, jak brzmi Twój rytm. Pobierz i zostań twórcą własnych rytmicznych historii!
+              </p>
+            </div>
+
+          </div>
+        </section>
+        <!-- Reviews Section -->
+        <section class="reviews-section" id="reviews">
+          <div class="reviews-container">
+            <h2>OPINIE GRACZY</h2>
+            <div class="reviews-grid">
+              <div class="review-card">
+                <p>
+                  „Tworzenie własnych map w Twin Cherry to niesamowite doświadczenie – w końcu mam grę, w której muzyka moja decyduje o rytmie.”
+                </p>
+                <div class="reviewer">
+                  <span class="reviewer-name">– Zoltán, 31 lat</span>
+                  <div class="stars">★ ★ ★ ★ ★</div>
+                </div>
+              </div>
+              <div class="review-card">
+                <p>
+                  „Interakcja ze społecznością i możliwość dzielenia się poziomami robi różnicę – gra nie nudzi się nawet po tygodniach.”
+                </p>
+                <div class="reviewer">
+                  <span class="reviewer-name">– Eszter, 28 lat</span>
+                  <div class="stars">★ ★ ★ ★ ★</div>
+                </div>
+              </div>
+              <div class="review-card">
+                <p>
+                  „Rhythm Idols dodają klimatu, a personalizacja nut sprawia, że każda rozgrywka wygląda inaczej.”
+                </p>
+                <div class="reviewer">
+                  <span class="reviewer-name">– László, 44 lata</span>
+                  <div class="stars">★ ★ ★ ★ ★</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!-- Contact Section -->
+        <section class="contact-section" id="contact">
+          <div class="contact-container">
+            <div class="contact-info">
+              <h2>KONTAKT</h2>
+              <ul class="contact-list">
+                <li>Masz pytania dotyczące gry?</li>
+                <li>Chciałbyś otrzymać wskazówki, jak ukończyć fabułę?</li>
+                <li>Chcesz podzielić się swoimi wrażeniami lub opinią?</li>
+              </ul>
+              <a
+                      class="google-play-btn"
+                      href="https://play.google.com/store/search?q=Twin%20Cherry&c=apps&hl=pl"
+              >
+                <img alt="Pobierz w Google Play" src="./assets/play.svg" />
+              </a>
+            </div>
+            <div class="contact-form-container">
+              <form class="contact-form">
+                <input placeholder="Imię" required="" type="text" />
+                <input placeholder="Email" required="" type="email" />
+                <input placeholder="Numer telefonu" type="tel" />
+                <button class="submit-btn" type="submit">Wyślij</button>
+              </form>
+            </div>
+          </div>
+        </section>
+      </main>
+      <footer class="footer">
+        <div class="footer-content">
+          <div class="footer-logo">
+            <img alt="Rivanoterano" src="./assets/main-logo.png" />
+            <span>Rivanoterano</span>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <div class="footer-text">
+            <p>Prawa autorskie Rivanoterano.com. 2025 © Wszelkie prawa zastrzeżone.</p>
+          </div>
+          <div class="footer-links">
+            <a href="./privacy.html">Polityka prywatności</a>
+            <a href="./terms.html">Regulamin</a>
+            <a href="./cookie.html">Polityka plików cookie</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script src="./index.js"></script>
+  </body>
+</html>
